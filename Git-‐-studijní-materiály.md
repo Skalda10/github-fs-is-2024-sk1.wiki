@@ -14,3 +14,11 @@
 ### Nastavení vaši identifikace pro commity na školních počítačích
 - `git config user.name` "Jméno Příjmení"
 - `git config user.email` "jmeno.prijmeni@tul.cz"
+
+### Nastavení vaši identifikace pro commity na domácích počítačích
+- `git config --global user.name` "Jméno Příjmení"
+- `git config --global user.email` "jmeno.prijmeni@tul.cz"
+
+### Zrušení identifikace (pro všechny repa v počítači)
+- `git config --global --unset user.name` 
+- `git config --global --unset user.email`
