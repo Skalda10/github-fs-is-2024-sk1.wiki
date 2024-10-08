@@ -12,8 +12,8 @@
 - `git config user.email`
 
 ### Nastavení vaši identifikace pro commity na školních počítačích
-- `git config user.name` "Jméno Příjmení"
-- `git config user.email` "jmeno.prijmeni@tul.cz"
+- `git config user.name` "Filip Skalický"
+- `git config user.email` "filip.skalicky@tul.cz"
 
 ### Nastavení vaši identifikace pro commity na domácích počítačích
 - `git config --global user.name` "Jméno Příjmení"
